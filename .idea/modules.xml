@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/BT-longestAscendingSubstring/BT-longestAscendingSubstring.iml" filepath="$PROJECT_DIR$/BT-longestAscendingSubstring/BT-longestAscendingSubstring.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BT-longestAscendingSubstring1/BT-longestAscendingSubstring1.iml" filepath="$PROJECT_DIR$/BT-longestAscendingSubstring1/BT-longestAscendingSubstring1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BT-recursiveBinarySearch/BT-recursiveBinarySearch.iml" filepath="$PROJECT_DIR$/BT-recursiveBinarySearch/BT-recursiveBinarySearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Lesson13.iml" filepath="$PROJECT_DIR$/.idea/Lesson13.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TH-algorithmComplexity/TH-algorithmComplexity.iml" filepath="$PROJECT_DIR$/TH-algorithmComplexity/TH-algorithmComplexity.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TH-binarysearch/TH-binarysearch.iml" filepath="$PROJECT_DIR$/TH-binarysearch/TH-binarysearch.iml" />
+    </modules>
+  </component>
+</project>
